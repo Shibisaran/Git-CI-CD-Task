@@ -1,0 +1,13 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - test -s index.html
+      - mkdir -p dist
+      - cp index.html dist/index.html
+
+artifacts:
+  base-directory: dist
+  files:
+    - index.html
